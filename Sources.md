@@ -184,3 +184,31 @@ S364|[www.trustpilot.com · rosebud.ai Reviews · Read Customer Service Reviews 
 S365|[www.trustpilot.com · Kongregate Reviews · Read Customer Service Reviews of www.kongregat](https://www.trustpilot.com/review/www.kongregate.com)|n.d.
 S367|[www.trustpilot.com · replit.com Reviews · Read Customer Service Reviews of replit.com Su](https://www.trustpilot.com/review/replit.com)|n.d.
 S368|[www.trustpilot.com · Miniclip Reviews · Read Customer Service Reviews of www.miniclip.co](https://www.trustpilot.com/review/www.miniclip.com)|n.d.
+S370|[www.instagram.com · Tapivio · Google Reviews (@tapivio) • Instagram photos and videos](https://www.instagram.com/tapivio/)|n.d.
+S381|[www.gov.uk · Search for a trade mark - GOV.UK Cookies on GOV.UK We use some esse](https://www.gov.uk/search-for-trademark)|n.d.
+S392|[gdpr-info.eu · Art. 8 GDPR – Conditions applicable to child's consent in relation ](https://gdpr-info.eu/art-8-gdpr/)|n.d.
+S393|[gdpr-info.eu · Art. 35 GDPR – Data protection impact assessment - General Data Pro](https://gdpr-info.eu/art-35-gdpr/)|n.d.
+S396|[digital-strategy.ec.europa.eu · The Digital Services Act · Shaping Europe’s digital future](https://digital-strategy.ec.europa.eu/en/policies/digital-services-act)|updated 2026-10-01
+S398|[www.legislation.gov.uk · Data Protection Act 2018](https://www.legislation.gov.uk/ukpga/2018/12/section/123)|n.d.
+S399|[commission.europa.eu · Consumer rights directive - European Commission](https://commission.europa.eu/law/law-topic/consumer-protection-law/consumer-contract-law/consumer-rights-directive_en)|n.d.
+S400|[www.fca.org.uk · Limited Network Exclusion (LNE) · FCA](https://www.fca.org.uk/firms/limited-network-exclusion)|n.d.
+S401|[www.eba.europa.eu · Guidelines on the limited network exclusion under PSD2 · European B](https://www.eba.europa.eu/regulation-and-policy/payment-services-and-electronic-money/guidelines-limited-network-exclusion-under-psd2)|n.d.
+S403|[finance.ec.europa.eu · Payment services - Finance - European Commission](https://finance.ec.europa.eu/consumer-finance-and-payments/payment-services/payment-services_en)|n.d.
+S405|[www.consumerfinance.gov · § 1005.20 Requirements for gift cards and gift certificates. · Cons](https://www.consumerfinance.gov/rules-policy/regulations/1005/20/)|n.d.
+S414|[developers.poki.com · Adding your game · Poki Documentation Developer Guide Sign In / Why](https://developers.poki.com/guide/adding-your-game)|n.d.
+S417|[developers.poki.com · Release process · Poki Documentation Developer Guide Sign In / Why ](https://developers.poki.com/guide/release-process)|n.d.
+S418|[docs.crazygames.com · Quality guidelines - CrazyGames Documentation](https://docs.crazygames.com/requirements/quality/)|n.d.
+S421|[partner.steamgames.com · Content Survey (Steamworks Documentation) Steamworks Documentation ](https://partner.steamgames.com/doc/gettingstarted/contentsurvey)|n.d.
+S427|[www.y8.com · Publish Your Game. Reach Millions. Stay in the Browser. Upload your](https://www.y8.com/upload)|n.d.
+S428|[www.kongregate.com · Play Free Online Games on Kongregate – The Ultimate Gaming Platform](https://www.kongregate.com/games/new)|n.d.
+S431|[developer.kongregate.com · Kongregate Developers](https://developer.kongregate.com/)|n.d.
+S432|[www.revenuecat.com · State of Subscription Apps 2026 · RevenueCat Back to the RevenueCat](https://www.revenuecat.com/state-of-subscription-apps-2026/)|2026 edition
+S436|[developers.google.com · AdSense for Platforms · Google for Developers](https://developers.google.com/adsense/platforms)|n.d.
+S444|[developers.google.com · AdSense for Platforms · Google for Developers](https://developers.google.com/adsense/platforms/transparent/faq)|n.d.
+S445|[developers.google.com · AdSense for Platforms · Google for Developers](https://developers.google.com/adsense/platforms/transparent/overview)|n.d.
+S452|[developers.google.com · AdSense for Platforms · Google for Developers](https://developers.google.com/adsense/platforms/register-interest)|n.d.
+S453|[developers.google.com · AdSense for Platforms · Google for Developers](https://developers.google.com/adsense/platforms/transparent/limitations)|n.d.
+S454|[developers.google.com · AdSense for Platforms · Google for Developers](https://developers.google.com/adsense/platforms/transparent/approvals)|n.d.
+S455|[developers.google.com · AdSense for Platforms · Google for Developers](https://developers.google.com/adsense/platforms/transparent/policy)|n.d.
+S456|[developers.google.com · AdSense for Platforms · Google for Developers](https://developers.google.com/adsense/platforms/direct/overview)|n.d.
+S457|[developers.google.com · AdSense for Platforms · Google for Developers](https://developers.google.com/adsense/platforms/transparent/initial-tasks)|n.d.
